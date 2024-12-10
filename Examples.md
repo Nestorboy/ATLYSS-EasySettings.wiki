@@ -1,3 +1,5 @@
+# BepInEx ConfigEntry
+
 Here's a simple example usage of EasySettings that uses BepInEx' ConfigEntry class:
 
 ```c#
